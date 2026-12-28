@@ -261,7 +261,7 @@ a {
   margin: 0 0 clamp(16px, 2.6vh, 30px);
   font-family: var(--display);
   font-weight: 800;
-  font-size: clamp(3.3rem, 13.7vw, 15.5rem);
+  font-size: clamp(3.3rem, 15.2vw, 17rem);
   line-height: 0.8;
   letter-spacing: -0.018em;
   text-transform: uppercase;
@@ -651,6 +651,10 @@ a {
     min-height: max(92svh, 560px);
   }
 
+  .wordmark {
+    font-size: clamp(2.6rem, 13.5vw, 9rem);
+  }
+
   .hero-media img {
     object-position: 58% 42%;
   }
@@ -685,12 +689,6 @@ a {
 
   .foot-mark {
     font-size: 20.2vw;
-  }
-}
-
-@media (max-width: 390px) {
-  .wordmark {
-    font-size: 12.6vw;
   }
 }
 
