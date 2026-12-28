@@ -42,10 +42,10 @@ Response to independent review r1 (`CHANGES_REQUIRED`):
 - **A1/A3 gallery**: uniform 2-column 16:10 grid, 8 curated cards, captions stacked (title + genre) and aligned; equal caption heights (0 px delta per row); dropped dead hover affordances.
 - **A2 OG card**: new branded 1200×630 `og.jpg` (hero art + wordmark + tagline + domain); added `og:image:alt`, Twitter title/description/image/alt.
 - **A4 credibility/metadata**: hero tagline names focus (strategy, simulation, arcade); footer adds location + GitHub link; JSON-LD `Organization` (name, url, logo, email, foundingDate 2026, address HK, sameAs GitHub).
-- **A5 responsive images**: srcset/sizes variants at 640/960/1400 (or source max) for all gallery cards; hero 960/1440/1920; band 960/1440/2200. `stationfront` max variant reduced from 504 KB to 262 KB. Mobile pass loads 640 px variants (total image payload under 400 KB in local mobile test).
+- **A5 responsive images**: srcset/sizes variants at 640/960/1400 (or source max) for all gallery cards; hero 960/1440/1920; band 960/1440/2200. `stationfront` max variant reduced from 504 KB to 262 KB. Mobile pass at DPR1 loads 640 px variants (~399 KB total images); at DPR2 it loads 960/880 px variants (~711 KB); 1440 DPR1 ~760 KB / DPR2 ~1.27 MB (per r2 review measurements).
 - **O1/O4/O5/O6**: `sr-only` h2 for "More games"; OFL licence files for Bodoni Moda + Manrope; `robots.txt`, `sitemap.xml`, custom `404.html`; duplicate `.contact` rule removed; `body { overflow-x: hidden }` removed (no horizontal overflow at any tested width).
 - **O3**: small text bumped (genre/footer 0.85 rem/0.84 rem); nav links min-height 44 px.
-- **O7**: `http://www` still takes two hops via GitHub Pages' apex redirect; unchanged (registrar/GitHub-managed).
+- **O7**: corrected after r2 review measurement — live `http://www`, `https://www` and `http://apex` each redirect to `https://laevatain.dev/` in a single 301 hop.
 
 ## Raw verification evidence at r2 freeze
 
