@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#070a10">
   <link rel="canonical" href="https://laevatain.dev/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Laevatain">
   <meta property="og:title" content="Laevatain — Independent game studio">
@@ -16,10 +17,35 @@
   <meta property="og:image" content="https://laevatain.dev/assets/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Laevatain wordmark over a spacecraft above Earth from Downrange 1950">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Laevatain — Independent game studio">
+  <meta name="twitter:description" content="Original worlds, built in-house. An independent game studio in Hong Kong.">
+  <meta name="twitter:image" content="https://laevatain.dev/assets/img/og.jpg">
+  <meta name="twitter:image:alt" content="Laevatain wordmark over a spacecraft above Earth from Downrange 1950">
+
   <link rel="preload" href="assets/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/img/hero.webp" as="image" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="preload" as="image" type="image/webp" href="assets/img/hero-1440.webp" imagesrcset="assets/img/hero-960.webp 960w, assets/img/hero-1440.webp 1440w, assets/img/hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=3">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Laevatain",
+    "url": "https://laevatain.dev/",
+    "logo": "https://laevatain.dev/favicon.svg",
+    "email": "laevatain@laevatain.dev",
+    "foundingDate": "2026",
+    "description": "Independent game studio in Hong Kong, making original strategy, simulation and arcade games.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hong Kong",
+      "addressCountry": "HK"
+    },
+    "sameAs": ["https://github.com/mimateinn"]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#games">Skip to games</a>
@@ -42,12 +68,12 @@
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-media" aria-hidden="true">
-        <img src="assets/img/hero.webp" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
+        <img src="assets/img/hero-1920.webp" srcset="assets/img/hero-960.webp 960w, assets/img/hero-1440.webp 1440w, assets/img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
       </div>
       <div class="wrap hero-inner">
         <h1 class="wordmark" id="hero-title"><span class="wordmark-line">Laevatain</span></h1>
         <div class="hero-foot">
-          <p class="hero-tagline">Independent game studio in Hong Kong.</p>
+          <p class="hero-tagline">Independent game studio in Hong Kong, making original worlds across strategy, simulation and arcade games.</p>
           <p class="hero-caption">Pictured: <strong>Downrange 1950</strong></p>
         </div>
       </div>
@@ -61,9 +87,9 @@
         </div>
 
         <div class="grid">
-          <figure class="game span-7">
+          <figure class="game">
             <div class="game-media">
-              <img src="assets/img/railpolis.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Railpolis, a city and railway tycoon game">
+              <img src="assets/img/railpolis-1155.webp" srcset="assets/img/railpolis-640.webp 640w, assets/img/railpolis-960.webp 960w, assets/img/railpolis-1155.webp 1155w" sizes="(min-width: 1860px) 855px, (min-width: 1001px) 46vw, (min-width: 681px) 45vw, 92vw" width="1155" height="722" loading="lazy" decoding="async" alt="White towers and orange-roofed low-rises in a dense Railpolis city skyline">
             </div>
             <figcaption>
               <span class="game-title">Railpolis</span>
@@ -71,9 +97,9 @@
             </figcaption>
           </figure>
 
-          <figure class="game span-5">
+          <figure class="game">
             <div class="game-media">
-              <img src="assets/img/medalpunk.webp" width="1600" height="900" loading="lazy" decoding="async" alt="MEDALPUNK, an arcade medal pusher game">
+              <img src="assets/img/medalpunk-1400.webp" srcset="assets/img/medalpunk-640.webp 640w, assets/img/medalpunk-960.webp 960w, assets/img/medalpunk-1400.webp 1400w" sizes="(min-width: 1860px) 855px, (min-width: 1001px) 46vw, (min-width: 681px) 45vw, 92vw" width="1400" height="788" loading="lazy" decoding="async" alt="A brass medal pusher machine glowing under warm lights in MEDALPUNK">
             </div>
             <figcaption>
               <span class="game-title">MEDALPUNK</span>
@@ -81,9 +107,9 @@
             </figcaption>
           </figure>
 
-          <figure class="game span-5">
+          <figure class="game">
             <div class="game-media">
-              <img src="assets/img/fantasy-voyage.webp" width="1600" height="901" loading="lazy" decoding="async" alt="Fantasy Voyage Chronicle, an age-of-sail adventure game">
+              <img src="assets/img/fantasy-voyage-1400.webp" srcset="assets/img/fantasy-voyage-640.webp 640w, assets/img/fantasy-voyage-960.webp 960w, assets/img/fantasy-voyage-1400.webp 1400w" sizes="(min-width: 1860px) 855px, (min-width: 1001px) 46vw, (min-width: 681px) 45vw, 92vw" width="1400" height="788" loading="lazy" decoding="async" alt="A caravel under full sail on a blue ocean in Fantasy Voyage Chronicle">
             </div>
             <figcaption>
               <span class="game-title">Fantasy Voyage Chronicle</span>
@@ -91,9 +117,9 @@
             </figcaption>
           </figure>
 
-          <figure class="game span-7">
+          <figure class="game">
             <div class="game-media">
-              <img src="assets/img/stationfront.webp" width="1440" height="860" loading="lazy" decoding="async" alt="Stationfront, a railway and property simulation set in Tokyo">
+              <img src="assets/img/stationfront-1280.webp" srcset="assets/img/stationfront-640.webp 640w, assets/img/stationfront-960.webp 960w, assets/img/stationfront-1280.webp 1280w" sizes="(min-width: 1860px) 855px, (min-width: 1001px) 46vw, (min-width: 681px) 45vw, 92vw" width="1280" height="695" loading="lazy" decoding="async" alt="Night aerial view of Tokyo with Tokyo Tower and glowing streets in Stationfront">
             </div>
             <figcaption>
               <span class="game-title">Stationfront</span>
@@ -105,7 +131,7 @@
     </section>
 
     <section class="band" aria-labelledby="solvara-title">
-      <img src="assets/img/solvara.webp" width="2200" height="1100" loading="lazy" decoding="async" alt="Earth seen from orbit in Solvara">
+      <img src="assets/img/solvara-2200.webp" srcset="assets/img/solvara-960.webp 960w, assets/img/solvara-1440.webp 1440w, assets/img/solvara-2200.webp 2200w" sizes="(min-width: 2200px) 2200px, 100vw" width="2200" height="1100" loading="lazy" decoding="async" alt="A stylised world map of Earth's continents and oceans in Solvara">
       <div class="band-caption">
         <div class="wrap band-caption-inner">
           <h2 id="solvara-title">Solvara</h2>
@@ -114,22 +140,33 @@
       </div>
     </section>
 
-    <section class="games games-more" aria-label="More games">
+    <section class="games games-more" aria-labelledby="more-title">
       <div class="wrap">
-        <div class="grid grid-more">
-          <figure class="game span-4">
+        <h2 id="more-title" class="sr-only">More games</h2>
+        <div class="grid">
+          <figure class="game">
             <div class="game-media">
-              <img src="assets/img/outerrace.webp" width="1280" height="720" loading="lazy" decoding="async" alt="outerrace, a pixel-art space race game">
+              <img src="assets/img/downrange-1400.webp" srcset="assets/img/downrange-640.webp 640w, assets/img/downrange-960.webp 960w, assets/img/downrange-1400.webp 1400w" sizes="(min-width: 1860px) 855px, (min-width: 1001px) 46vw, (min-width: 681px) 45vw, 92vw" width="1400" height="875" loading="lazy" decoding="async" alt="A rocket on its launch pad at sunset in Downrange 1950">
             </div>
             <figcaption>
-              <span class="game-title">outerrace</span>
-              <span class="game-genre">Pixel space race</span>
+              <span class="game-title">Downrange 1950</span>
+              <span class="game-genre">Space-race strategy</span>
             </figcaption>
           </figure>
 
-          <figure class="game span-4">
+          <figure class="game">
             <div class="game-media">
-              <img src="assets/img/stellara.webp" width="1280" height="720" loading="lazy" decoding="async" alt="STELLARA, a seamless space 4X strategy game">
+              <img src="assets/img/first-cosmic-1400.webp" srcset="assets/img/first-cosmic-640.webp 640w, assets/img/first-cosmic-960.webp 960w, assets/img/first-cosmic-1400.webp 1400w" sizes="(min-width: 1860px) 855px, (min-width: 1001px) 46vw, (min-width: 681px) 45vw, 92vw" width="1400" height="788" loading="lazy" decoding="async" alt="A harbour city with a high-speed train, buses, an aircraft and a container ship in First Cosmic Velocity">
+            </div>
+            <figcaption>
+              <span class="game-title">First Cosmic Velocity</span>
+              <span class="game-genre">Space-race strategy</span>
+            </figcaption>
+          </figure>
+
+          <figure class="game">
+            <div class="game-media">
+              <img src="assets/img/stellara-880.webp" srcset="assets/img/stellara-640.webp 640w, assets/img/stellara-880.webp 880w" sizes="(min-width: 1860px) 855px, (min-width: 1001px) 46vw, (min-width: 681px) 45vw, 92vw" width="880" height="550" loading="lazy" decoding="async" alt="A ringed planet and golden rings against a starfield in STELLARA">
             </div>
             <figcaption>
               <span class="game-title">STELLARA</span>
@@ -137,33 +174,13 @@
             </figcaption>
           </figure>
 
-          <figure class="game span-4">
+          <figure class="game">
             <div class="game-media">
-              <img src="assets/img/gigawatt.webp" width="1600" height="900" loading="lazy" decoding="async" alt="GIGAWATT, a software-to-AI company tycoon game">
+              <img src="assets/img/outerrace-1280.webp" srcset="assets/img/outerrace-640.webp 640w, assets/img/outerrace-960.webp 960w, assets/img/outerrace-1280.webp 1280w" sizes="(min-width: 1860px) 855px, (min-width: 1001px) 46vw, (min-width: 681px) 45vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="A rocket climbing through a blue sky above white clouds in outerrace">
             </div>
             <figcaption>
-              <span class="game-title">GIGAWATT</span>
-              <span class="game-genre">Tech company tycoon</span>
-            </figcaption>
-          </figure>
-
-          <figure class="game span-6">
-            <div class="game-media">
-              <img src="assets/img/terraline.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="TerraLine Tycoon, a transport tycoon game">
-            </div>
-            <figcaption>
-              <span class="game-title">TerraLine Tycoon</span>
-              <span class="game-genre">Transport tycoon</span>
-            </figcaption>
-          </figure>
-
-          <figure class="game span-6">
-            <div class="game-media">
-              <img src="assets/img/hexara.webp" width="1251" height="1270" loading="lazy" decoding="async" alt="HEXARA, a hex-world strategy game">
-            </div>
-            <figcaption>
-              <span class="game-title">HEXARA</span>
-              <span class="game-genre">Hex-world strategy</span>
+              <span class="game-title">outerrace</span>
+              <span class="game-genre">Pixel space race</span>
             </figcaption>
           </figure>
         </div>
@@ -176,8 +193,8 @@
       <h2 class="contact-title">Say hello.</h2>
       <a class="contact-email" href="mailto:laevatain@laevatain.dev">laevatain@laevatain.dev</a>
       <div class="foot-row">
-        <span>© 2026 Laevatain</span>
-        <span>Independent game studio, Hong Kong</span>
+        <span>© 2026 Laevatain, Hong Kong</span>
+        <a class="foot-link" href="https://github.com/mimateinn" target="_blank" rel="noopener noreferrer" aria-label="Laevatain on GitHub">GitHub</a>
       </div>
     </div>
     <div class="foot-mark" aria-hidden="true">Laevatain</div>
